@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "inventoryrandomizer",
+    "name": "Inventory Randomizer",
+    "description": "Embaralha os 27 slots do inventario principal ao pressionar uma tecla.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": [],
+    "useDependencyInformation": false
+  }
+]
